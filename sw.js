@@ -1,4 +1,4 @@
-const tag='cheese-table-',version=tag+'264af154c0e6'
+const tag='cheese-table-',version=tag+'d3c25c62c451'
 const root=self.registration.scope
 const index=new URL('index.html',root).href
 self.addEventListener('install',event=>event.waitUntil((async()=>{
